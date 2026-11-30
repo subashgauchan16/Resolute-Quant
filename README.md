@@ -45,7 +45,7 @@ The workspace and the research code are kept in a private repository for now, be
 
 **Risk and scenarios.** The worst and best day in the sample, two-standard-deviation moves, and a block bootstrap of the company's own returns (10,000 paths of 5-day blocks over 20 trading days), with the spread of where the paths ended.
 
-![Resolute Quant bot office with simulated data: a 3D office with labelled desks and an office log](site/assets/img/workspace-bots.webp)
+![Resolute Quant bot office with simulated data: a 3D office floor with a trading floor of robot desks, a vault, a data room, an order gate, a manager office and a lounge, beside a table of every desk](site/assets/img/terminal-bots-office-dark.webp)
 
 **The bot office.** Each desk is one program and lights up only when that program is working. Planned desks are dark and do nothing yet. Below the office are the gates every bot must pass and the safety controls.
 

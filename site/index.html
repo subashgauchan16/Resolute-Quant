@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Resolute Quant, a market research terminal in progress</title>
-<meta name="description" content="Resolute Quant is a personal market research terminal, built in the open by Subash Gauchan. Five forecasting experiments have been run and none has passed its tests. It places no orders.">
+<meta name="description" content="Resolute Quant is a personal market research terminal, built in the open by Subash Gauchan. Thirteen forecasting experiments have run; one has passed its development tests and is now on a forward record. Two of nine gates are passed. It places no orders.">
 <meta property="og:title" content="Resolute Quant">
-<meta property="og:description" content="A personal market research terminal that tests its own forecasts against pass marks fixed in advance. A work in progress. It places no orders.">
+<meta property="og:description" content="A personal market research terminal that tests its own forecasts against pass marks fixed in advance. Two of nine gates passed. It places no orders.">
 <meta property="og:image" content="https://subashgauchan16.github.io/Resolute-Quant/assets/resolute-quant-logo.webp">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,6 +14,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Marcellus&display=swap">
 <link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/rq-method.css">
+<link rel="stylesheet" href="assets/theme-swap.css">
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -25,12 +26,12 @@
 
 <header class="hero" id="top">
   <div class="hero-copy">
-    <p class="status"><span class="dot" aria-hidden="true"></span>Work in progress. Places no orders.</p>
+    <p class="status"><span class="dot" aria-hidden="true"></span>Work in progress. Paper only, places no real orders. Updated 30 Nov 2026.</p>
     <h1><span class="wordmark">Resolute Quant</span><span class="tagline">A market research terminal that tests its own forecasts, and records the ones that fail.</span></h1>
     <p class="lede">It brings stocks, crypto, indices, currencies and gold onto one screen, through a local backend that checks every value. Beside it sits a research workspace where every forecast has to beat simple rules, after costs, against pass marks written down before the run.</p>
     <dl class="facts">
-      <div><dt>Forecasting experiments</dt><dd><b>0 of 5</b> passed their tests</dd></div>
-      <div><dt>Acceptance checks</dt><dd><b>53 of 55</b> passing, 2 open</dd></div>
+      <div><dt>Forecasting experiments</dt><dd><b>1 of 13</b> passed development tests, now on a forward record</dd></div>
+      <div><dt>Stage gates</dt><dd><b>2 of 9</b> passed: charter and foundation</dd></div>
       <div><dt>Where it runs</dt><dd><b>Locally</b>on your own computer, not hosted</dd></div>
     </dl>
     <div class="actions"><a class="button" href="#evidence">See the evidence</a><a class="button ghost" href="https://github.com/subashgauchan16/Resolute-Quant" rel="noopener noreferrer">View the source</a></div>
@@ -38,9 +39,9 @@
   <figure class="preview">
     <div class="window">
       <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i><span>Research workspace</span></div>
-      <img src="assets/img/workspace-overview.webp" width="1600" height="1000" alt="The research workspace with simulated data: a daily chart with indicators, a readout table, next-day volatility, a live Monte Carlo fan, a regime dial and the bot pipeline.">
+      <img src="assets/img/terminal-desk-dark.webp" data-light="assets/img/terminal-desk-light.webp" width="1600" height="1000" alt="The research workspace with simulated data: a system pulse row, a readout for a fictional company and a daily chart with Bollinger bands, a moving average and volume.">
     </div>
-    <figcaption><b>Simulated data.</b> The terminal's own code running on generated prices for fictional companies. Not real market data or a real model result.</figcaption>
+    <figcaption><b>Simulated data.</b> The terminal's own code running on generated prices for fictional companies, marked by a banner. Not real market data or a real model result.</figcaption>
   </figure>
 </header>
 
@@ -53,19 +54,31 @@
     </div>
     <div class="gallery">
       <figure>
-        <img loading="lazy" src="assets/img/markets-heikin-ashi.webp" width="1600" height="1000" alt="Markets chart with simulated data, drawn as Heikin-Ashi candles, with the chart style menu above it.">
-        <figcaption><b>Markets.</b> Six chart styles drawn from the same bars. The legend always shows the real bar, even when Heikin-Ashi draws averaged prices.</figcaption>
+        <img loading="lazy" src="assets/img/pestle-world-dark.webp" data-light="assets/img/pestle-world-light.webp" width="1600" height="1000" alt="PESTLE world view with simulated values: a world map coloured by yearly inflation, layer buttons for the six factors, a ranked list of countries, a country card and the fictional company's sentences naming each country.">
+        <figcaption><b>PESTLE, world view.</b> Six layers of country measures on a map or a globe, with a rank, a year slider and a country card. Countries a company's own documents name are outlined, with the sentences behind them. Built, in review.</figcaption>
       </figure>
       <figure>
-        <img loading="lazy" src="assets/img/workspace-risk.webp" width="1600" height="1000" alt="Risk page with simulated data: scenarios, a Monte Carlo price range and a histogram of where the paths ended.">
-        <figcaption><b>Risk.</b> Worst and best days, two-standard-deviation moves, and a block bootstrap of the company's own returns. It describes risk; it doesn't forecast.</figcaption>
+        <img loading="lazy" src="assets/img/pestle-signals-dark.webp" data-light="assets/img/pestle-signals-light.webp" width="1600" height="1000" alt="Signals with fictional data: green and red bubbles for topics in a fictional annual report, top-ten lists of upbeat and troubled topics, the sentences behind one topic, and a stacked area chart of how much each factor is written about.">
+        <figcaption><b>Signals.</b> The topics of the latest annual report, green when the company writes about them more upbeat, red when more troubled, with the sentences behind each. How a company writes, not a trading signal. Built, in review.</figcaption>
       </figure>
       <figure>
-        <img loading="lazy" src="assets/img/workspace-bots.webp" width="1600" height="1000" alt="Bot office with simulated data: a 3D office with labelled desks and an office log.">
-        <figcaption><b>Bot office.</b> Each desk is one program, lit only when it is actually working. Planned desks stay dark and do nothing.</figcaption>
+        <img loading="lazy" src="assets/img/terminal-bots-office-dark.webp" data-light="assets/img/terminal-bots-office-light.webp" width="1600" height="1000" alt="The bot office with simulated data: a 3D floor plan with a trading floor of robot desks, a vault, a data room, an order gate, a manager office and a lounge, with a table of every desk, where it sits, what it is doing and its state.">
+        <figcaption><b>The bot office.</b> The whole bot team as a 3D office floor. Each robot is one program and lights up only from that program's real state, with a table of every desk beside it. Paper only: the office can't place an order. Built, in review.</figcaption>
+      </figure>
+      <figure>
+        <img loading="lazy" src="assets/img/terminal-bots-pipeline-dark.webp" data-light="assets/img/terminal-bots-pipeline-light.webp" width="1600" height="1000" alt="The bot pipeline tile with simulated agents: signal, analyst, portfolio and execution desks and a manager, each on a model with your own key, with its last call and calls today, the order gate between them, and counts between the stages.">
+        <figcaption><b>Bot tiles, with your own keys.</b> Each agent desk runs on a model you bring your own key for (BYOK), and every order still passes the code's risk engine. Shown here with replayed calls on fictional data: no model is called. In the real terminal the agent desks stay off until the data provider approves in writing.</figcaption>
+      </figure>
+      <figure>
+        <img loading="lazy" src="assets/img/terminal-portfolio-dark.webp" data-light="assets/img/terminal-portfolio-light.webp" width="1600" height="1000" alt="The Portfolio page with simulated data: net asset value, cash, unrealised and realised profit, drawdown and beta, a heat map of holdings and an allocation ring by industry.">
+        <figcaption><b>Portfolio.</b> The paper ledger read as a portfolio: value, profit and loss, drawdown, beta, holdings and allocation by industry. Read-only.</figcaption>
+      </figure>
+      <figure>
+        <img loading="lazy" src="assets/img/terminal-fa-dark.webp" data-light="assets/img/terminal-fa-light.webp" width="1600" height="1000" alt="The financial analysis tile with invented statements: ten years of revenue as bars, and the income statement table with growth.">
+        <figcaption><b>Company revenue.</b> Income statement, balance sheet, cash flow and ratios as filed with the SEC, up to ten years or eight quarters, with the revenue line charted.</figcaption>
       </figure>
     </div>
-    <p class="disclose">Every screenshot here uses fictional companies and generated prices, marked by a banner. The data providers' terms allow private research, not public display. The research workspace's code is kept in a private repository for the same reason; this repository holds the earlier terminal.</p>
+    <p class="disclose">Every screenshot here uses fictional companies, generated prices, invented paper trades, agent calls and statements, and simulated country figures, marked by a banner. Each one is shown in the dark and the light theme: drag the divider, or press Dark, Both or Light. The data providers' terms allow private research, not public display. The research workspace's code is kept in a private repository for the same reason; this repository holds the earlier terminal.</p>
 
     <div class="ledger">
       <div>
@@ -74,20 +87,22 @@
           <li>One command starts the terminal, and it reports clearly if its port is taken.</li>
           <li>All market data passes through a local backend that validates it. The page connects to no provider directly.</li>
           <li>Bad provider values are dropped and counted, never repaired or invented.</li>
-          <li>If the backend stops, the page says so and recovers by itself when it returns.</li>
-          <li>A research workspace with indicators, risk scenarios, Monte Carlo ranges and six chart styles.</li>
-          <li>Five forecasting experiments, run with pass marks fixed in advance.</li>
+          <li>Every test suite runs on CI and fails loudly. The main branch is protected and needs a review before anything merges.</li>
+          <li>A research workspace with indicators, risk scenarios, Monte Carlo ranges, six chart styles and a world market clock.</li>
+          <li>Company PESTLE read from public filings, company reports and reported emissions, every item kept with its source.</li>
+          <li>A paper trading desk whose risk engine has the final say. Real orders are blocked in code.</li>
+          <li>Thirteen forecasting experiments, each with its pass marks written down before the run.</li>
         </ul>
       </div>
       <div>
         <h3>Not done yet</h3>
         <ul class="open">
-          <li>A model that has passed its tests. None has, so there is no evidence of any edge.</li>
-          <li>The main five-day volatility test: designed, but not yet frozen or started.</li>
-          <li>Two acceptance checks: frame smoothness under load, and a memory growth limit.</li>
-          <li>Resizable panels, and a longer history whose terms allow model training.</li>
+          <li>A proven model. One method passed its development tests on 19 Nov and is now recorded week by week; nothing is proven until that record is judged.</li>
+          <li>The main five-day volatility test: designed, its weekly record built and in review, not yet frozen.</li>
+          <li>The shared panel system with its light theme, the PESTLE world view and the bot office shown above: built, waiting for review.</li>
+          <li>Gate 3, data cleared: waiting for written confirmations from the data providers.</li>
           <li>Testing on other computers and against a real provider outage.</li>
-          <li>Any live trading. It isn't on this roadmap, and no execution layer exists.</li>
+          <li>Any real-money trading. Nothing can send a real order; that would need its own gate, separate approval, risk limits, monitoring and a tested kill switch.</li>
         </ul>
       </div>
     </div>
@@ -95,74 +110,77 @@
 
   <section id="roadmap" class="band">
     <div class="section-head">
-      <h2>Seven stages, in order</h2>
-      <p>Each stage closes only when its "done means" holds. Gates, not dates, decide progress.</p>
+      <h2>Nine stages, each closed by a gate</h2>
+      <p>The plan adopted on 11 Nov 2026. A stage closes only when its gate's criteria are met with evidence and the gate is signed. Gates, not dates, decide progress.</p>
     </div>
     <ul class="legend" aria-label="Key">
-      <li><i class="mark done" aria-hidden="true"></i>Done</li>
+      <li><i class="mark done" aria-hidden="true"></i>Gate passed</li>
       <li><i class="mark now" aria-hidden="true"></i>In progress</li>
-      <li><i class="mark cond" aria-hidden="true"></i>Only if research passes</li>
+      <li><i class="mark hold" aria-hidden="true"></i>On hold</li>
+      <li><i class="mark cond" aria-hidden="true"></i>Not started, or only if earlier gates pass</li>
     </ul>
-    <ol class="track" aria-label="Project stages">
-      <li class="done"><i class="mark done" aria-hidden="true"></i><span class="n">Stage 1</span><b>A working terminal</b><small>Done</small></li>
-      <li class="done"><i class="mark done" aria-hidden="true"></i><span class="n">Stage 2</span><b>All data through the backend</b><small>Done</small></li>
-      <li class="done"><i class="mark done" aria-hidden="true"></i><span class="n">Stage 3</span><b>Research plan written</b><small>Done</small></li>
-      <li class="done"><i class="mark done" aria-hidden="true"></i><span class="n">Stage 4</span><b>A permitted data source</b><small>Done</small></li>
-      <li class="done"><i class="mark done" aria-hidden="true"></i><span class="n">Stage 5</span><b>Research workspace</b><small>Done</small></li>
-      <li class="now"><i class="mark now" aria-hidden="true"></i><span class="n">Stage 6</span><b>Forecast tests</b><small>In progress</small></li>
-      <li class="cond"><i class="mark cond" aria-hidden="true"></i><span class="n">Stage 7</span><b>Paper observation</b><small>Only if research passes</small></li>
+    <ol class="track nine" aria-label="Project stages">
+      <li class="done"><i class="mark done" aria-hidden="true"></i><span class="n">Stage 1</span><b>Charter</b><small>G1 passed</small></li>
+      <li class="done"><i class="mark done" aria-hidden="true"></i><span class="n">Stage 2</span><b>Foundation</b><small>G2 passed</small></li>
+      <li class="hold"><i class="mark hold" aria-hidden="true"></i><span class="n">Stage 3</span><b>Data rights</b><small>On hold</small></li>
+      <li class="cond"><i class="mark cond" aria-hidden="true"></i><span class="n">Stage 4</span><b>Research harness</b><small>Not started</small></li>
+      <li class="cond"><i class="mark cond" aria-hidden="true"></i><span class="n">Stage 5</span><b>Model validation</b><small>Not started</small></li>
+      <li class="now"><i class="mark now" aria-hidden="true"></i><span class="n">Stage 6</span><b>Platform</b><small>In progress</small></li>
+      <li class="cond"><i class="mark cond" aria-hidden="true"></i><span class="n">Stage 7</span><b>Operations</b><small>Not started</small></li>
+      <li class="cond"><i class="mark cond" aria-hidden="true"></i><span class="n">Stage 8</span><b>Paper pilot</b><small>Conditional</small></li>
+      <li class="cond"><i class="mark cond" aria-hidden="true"></i><span class="n">Stage 9</span><b>Controlled launch</b><small>Conditional</small></li>
     </ol>
 
     <div class="stages">
-      <h3 class="group">Completed</h3>
+      <h3 class="group">Gates passed</h3>
       <article class="stage done">
         <p class="sn"><i class="mark done" aria-hidden="true"></i>Stage 1</p>
-        <h4>A working terminal</h4>
-        <p>A watchlist, a price chart, an order book, a live trade tape and price alerts, started with one command.</p>
-        <p class="means"><b>Done means</b> it starts with one command and its acceptance checks run in a real browser. Two are still open: frame smoothness under load, and a memory growth limit.</p>
+        <h4>Discovery and charter</h4>
+        <p>What is being built, for whom, within which limits, and what counts as a reason to stop, written into one signed charter: risk limits, markets in scope, the first research target and the data route.</p>
+        <p class="means"><b>G1, charter approved:</b> GO on 11 Nov 2026. All ten criteria met with evidence.</p>
       </article>
       <article class="stage done">
         <p class="sn"><i class="mark done" aria-hidden="true"></i>Stage 2</p>
-        <h4>All data through the backend</h4>
-        <p>The page never contacts a provider. A local Python backend fetches every price, checks it and passes it on. Timeframes are offered only where the provider really supplies them.</p>
-        <p class="means"><b>Done means</b> the page's only requests go to its own backend, plus the web fonts.</p>
-      </article>
-      <article class="stage done">
-        <p class="sn"><i class="mark done" aria-hidden="true"></i>Stage 3</p>
-        <h4>Research plan written</h4>
-        <p>Modest questions first: how much a price will move, not which way. A simple benchmark first, then transparent rules, then statistical models, all walked forward in time order.</p>
-        <p class="means"><b>Done means</b> the questions, tests and pass marks were written down before any model was trained.</p>
-      </article>
-      <article class="stage done">
-        <p class="sn"><i class="mark done" aria-hidden="true"></i>Stage 4</p>
-        <h4>A permitted data source</h4>
-        <p>Daily and 5-minute US stock bars, whose provider confirmed in writing that private research use is allowed. Publishing the data, or figures derived from it, is not.</p>
-        <p class="means"><b>Done means</b> a source is chosen whose terms allow model research. A longer history for training is still being looked for.</p>
-      </article>
-      <article class="stage done">
-        <p class="sn"><i class="mark done" aria-hidden="true"></i>Stage 5</p>
-        <h4>Research workspace</h4>
-        <p>Sections for forecasts, models, risk, news, company analysis and data sources, with indicators and six chart styles. Resizable panels are still to come.</p>
-        <p class="means"><b>Done means</b> it runs on the same validated backend, and every existing check still passes.</p>
+        <h4>Foundation and hygiene</h4>
+        <p>Every suite runs on CI and fails loudly, the main branch is protected and needs a review, dependencies are locked and audited, and the desktop app builds cleanly from its own instructions.</p>
+        <p class="means"><b>G2, foundation proven:</b> GO on 25 Nov 2026, after an independent review and the owner's sign-off. All eight criteria met.</p>
       </article>
 
-      <h3 class="group">Ongoing research</h3>
+      <h3 class="group">Now</h3>
       <article class="stage now">
         <p class="sn"><i class="mark now" aria-hidden="true"></i>Stage 6</p>
-        <h4>Forecast tests</h4>
-        <p>Five experiments have run, and none passed. The main five-day volatility test is designed but not frozen, and it hasn't started. <a href="#evidence">See each verdict.</a></p>
-        <p class="means"><b>Done means</b> every model has a recorded result against pass marks fixed in advance. "No edge found" is a valid outcome.</p>
+        <h4>Platform and interfaces</h4>
+        <p>The terminal itself: its panels and research views, the paper desk and its risk engine, an audit log and a kill switch. A shared panel system, a light theme and the PESTLE world view are built and in review.</p>
+        <p class="means"><b>G6, platform feature-complete:</b> a recorded day replays to identical decisions, every risk limit has a test, the kill switch stops every agent within five seconds in simulation, and a 72-hour run stays stable.</p>
+      </article>
+      <article class="stage hold">
+        <p class="sn"><i class="mark hold" aria-hidden="true"></i>Stage 3</p>
+        <h4>Data readiness and rights</h4>
+        <p>Each source a model uses needs written terms covering use, storage and redistribution, an audited dataset with a fingerprint, and a published data dictionary. On hold until the providers' written replies arrive.</p>
+        <p class="means"><b>G3, data cleared:</b> not reviewed yet.</p>
       </article>
 
-      <h3 class="group">Conditional</h3>
+      <h3 class="group">Next, in order</h3>
+      <article class="stage cond">
+        <p class="sn"><i class="mark cond" aria-hidden="true"></i>Stages 4 and 5</p>
+        <h4>Research harness, then model validation</h4>
+        <p>The experiments so far follow pre-registration. These stages make the harness itself trusted, then judge models on records saved before each outcome. <a href="#evidence">See each verdict.</a></p>
+        <p class="means"><b>G4 and G5:</b> harness trusted; a model fit for paper observation. "No edge found" is a valid outcome.</p>
+      </article>
       <article class="stage cond">
         <p class="sn"><i class="mark cond" aria-hidden="true"></i>Stage 7</p>
-        <h4>Paper observation</h4>
-        <p>Only if a model passes: its forecasts are watched against live markets with no money at risk. Forecasts are recorded before the outcome is known, and no orders are placed.</p>
-        <p class="means"><b>Done means</b> months of recorded forecasts, judged by rules set beforehand.</p>
+        <h4>Deployment and operations</h4>
+        <p>Monitoring, recovery and runbooks, so the terminal can run unattended and say clearly when something has stopped.</p>
+        <p class="means"><b>G7, production ready:</b> not reviewed yet.</p>
+      </article>
+      <article class="stage cond">
+        <p class="sn"><i class="mark cond" aria-hidden="true"></i>Stages 8 and 9</p>
+        <h4>Paper pilot, then a controlled launch</h4>
+        <p>Only if a model passes G5: it trades on paper with no money at risk, judged by rules set beforehand. Anything beyond paper needs G8, a separate decision that never follows automatically.</p>
+        <p class="means"><b>G8 and G9:</b> live authorised; a recurring review after any launch.</p>
       </article>
     </div>
-    <p class="disclose">The stages show project progress, not prices. Live trading is not on this roadmap. It would need separate approval, risk limits, monitoring and a tested kill switch.</p>
+    <p class="disclose">The stages show project progress, not prices. Real money stays blocked unless G8 is passed, which needs separate approval, risk limits, monitoring and a tested kill switch.</p>
   </section>
 
   <section id="evidence" class="band">
@@ -172,9 +190,9 @@
     </div>
 
     <dl class="tally">
-      <div><dt>Experiments run</dt><dd>5</dd></div>
-      <div><dt>Passed their pre-set tests</dt><dd>0</dd></div>
-      <div><dt>Main test</dt><dd class="small">Designed, not started</dd></div>
+      <div><dt>Experiments run</dt><dd>13</dd></div>
+      <div><dt>Passed development tests</dt><dd>1</dd></div>
+      <div><dt>Main test</dt><dd class="small">Designed, not yet frozen</dd></div>
       <div><dt>Models in use for trading</dt><dd>None</dd></div>
     </dl>
 
@@ -240,13 +258,49 @@
         <p class="audit"><span class="lbl">Audit record</span>Pre-registered plan, run record and forensic review, private. The review found the network couldn't tell how recent a move was, so its result isn't counted</p>
       </article>
       <article class="result">
+        <p class="verdict fail">Failed<small>Better, without enough evidence</small></p>
+        <div class="what"><h4>6. Next-day volatility with HARQ</h4><p>Can the volatility model trust yesterday's reading less on days it was measured with more noise? HARQ, which weights the daily term by realised quarticity, against every simple rule including EWMA.</p></div>
+        <p class="mark-text"><span class="lbl">Pass mark</span>The same marks as experiment 4, fixed before the run.</p>
+        <p class="audit"><span class="lbl">Audit record</span>Pre-registered plan and run record, private</p>
+      </article>
+      <article class="result">
+        <p class="verdict fail">Failed<small>Costs still win</small></p>
+        <div class="what"><h4>7. Next-day returns with a no-trade band</h4><p>Do the direction forecasts survive costs if the book only trades when a forecast is clearly away from zero? The earlier candidates, with a band that holds the position otherwise.</p></div>
+        <p class="mark-text"><span class="lbl">Pass mark</span>Beat every benchmark after costs, with the marks set before the run.</p>
+        <p class="audit"><span class="lbl">Audit record</span>Pre-registered plan and run record, private</p>
+      </article>
+      <article class="result">
+        <p class="verdict fail">Failed<small>Repaired, still no edge</small></p>
+        <div class="what"><h4>8 to 10. The models, repaired and retrained</h4><p>The 1D network was given a fix for the flaw the forensic review found, and XGBoost and LightGBM were regularised after they were found to overfit. The overfitting went, the edge didn't appear.</p></div>
+        <p class="mark-text"><span class="lbl">Pass mark</span>Each model's original marks, unchanged.</p>
+        <p class="audit"><span class="lbl">Audit record</span>Forensic review, plans and run records, private</p>
+      </article>
+      <article class="result">
+        <p class="verdict fail">Failed<small>None passed</small></p>
+        <div class="what"><h4>11. Machine learning for next-day volatility</h4><p>Can the tree models and the network forecast how much a price will move tomorrow, where they couldn't forecast which way? The same benchmarks as experiment 4.</p></div>
+        <p class="mark-text"><span class="lbl">Pass mark</span>The marks of experiment 4.</p>
+        <p class="audit"><span class="lbl">Audit record</span>Run record, private</p>
+      </article>
+      <article class="result">
+        <p class="verdict fail">Failed<small>Lost to buy-and-hold</small></p>
+        <div class="what"><h4>12. Sizing positions by forecast risk</h4><p>Does cutting exposure when risk is forecast high, and raising it when low, make a better portfolio than not doing so? The volatility-managed portfolio idea, tested with the five-day forecasts.</p></div>
+        <p class="mark-text"><span class="lbl">Pass mark</span>Beat both no sizing and sizing by EWMA, with marks fixed before the run.</p>
+        <p class="audit"><span class="lbl">Audit record</span>Pre-registered plan and run record, private</p>
+      </article>
+      <article class="result">
+        <p class="verdict pass">Passed<small>Development only</small></p>
+        <div class="what"><h4>13. Volatility forecasts as weekly risk limits</h4><p>How much could a position lose this week? A limit has to be honest (broken about as often as it says), not clustered, and tighter than EWMA's. A blend of EWMA and HAR passed every mark on past data, then was frozen on 19 Nov.</p></div>
+        <p class="mark-text"><span class="lbl">Pass mark</span>Four marks fixed before the run. Now judged again on a forward record, week by week, by rules frozen before any outcome.</p>
+        <p class="audit"><span class="lbl">Audit record</span>Pre-registered plan, frozen files and an append-only forward record, private</p>
+      </article>
+      <article class="result">
         <p class="verdict pending">Not started<small>Design not yet frozen</small></p>
-        <div class="what"><h4>6. Five-day volatility, the main test</h4><p>How much will the price move over the next week? Pooled log-HAR, LightGBM and a blend of EWMA and HAR, all against EWMA. A comparison on past data chose the blend as the candidate.</p></div>
+        <div class="what"><h4>14. Five-day volatility, the main test</h4><p>How much will the price move over the next week? Pooled log-HAR, LightGBM and a blend of EWMA and HAR, all against EWMA. A comparison on past data chose the blend as the candidate.</p></div>
         <p class="mark-text"><span class="lbl">Pass mark</span>Prospective: 78 weeks of forecasts saved before each week, judged by a test fixed when the design is frozen.</p>
-        <p class="audit"><span class="lbl">Audit record</span>Specification and freeze rule written, private. Forensic checks on invented data passed</p>
+        <p class="audit"><span class="lbl">Audit record</span>Specification and freeze rule written, private. Forensic checks on invented data passed. Its weekly record is built and in review</p>
       </article>
     </div>
-    <p class="disclose">Audit records stay in the private repository, because they contain figures derived from licensed data. The method on this page is complete; only the scores are withheld. Monte Carlo ranges and the risk board describe risk and make no forecast. The paper trading simulator is built and tested on invented prices only, with position and exposure limits, a 3% daily loss limit, a 10% drawdown limit and a kill switch. It isn't connected to any broker or bot, and it is waiting for review.</p>
+    <p class="disclose">Audit records stay in the private repository, because they contain figures derived from licensed data. The method on this page is complete; only the scores are withheld. Monte Carlo ranges and the risk board describe risk and make no forecast. The paper trading simulator is built and tested on invented prices only, with position and exposure limits, a 3% daily loss limit, a 10% drawdown limit and a kill switch. It can't send a real order, and it trades only on paper.</p>
   </section>
 
   <section id="engineering" class="band">
@@ -423,5 +477,6 @@
   <p><a href="https://subashgauchan16.github.io/SubashGauchan-Data-Analytics-Portfolio/">Subash Gauchan's portfolio</a></p>
 </footer>
 <script src="assets/site.js" defer></script>
+<script src="assets/theme-swap.js" defer></script>
 </body>
 </html>
