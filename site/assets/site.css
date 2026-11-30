@@ -244,3 +244,7 @@ footer p:first-child{color:var(--ink)}
   .shine{display:none}
   .window,.preview:hover .window{transform:none;transition:none}
 }
+/* the dark and light compare (theme-swap.css) */
+.tswap,.tswap-btns{--ts-accent:var(--gold);--ts-line:var(--line);--ts-ink:var(--ink);--ts-bg:var(--black);--ts-font:var(--text)}
+.gallery .tswap{border:1px solid var(--line);border-radius:6px}
+.gallery .tswap img{border:0;border-radius:0}

@@ -1,0 +1,23 @@
+/* Dark and light, side by side (theme-swap.js). Each site sets --ts-accent, --ts-line, --ts-ink and --ts-bg. */
+.tswap{position:relative;--split:50%;overflow:hidden;line-height:0}
+.tswap img{display:block;width:100%;height:auto}
+.tswap .tswap-light{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;clip-path:inset(0 0 0 var(--split));border:0!important;border-radius:0!important}
+.tswap-bar{position:absolute;top:0;bottom:0;left:var(--split);width:2px;margin-left:-1px;background:var(--ts-accent,#d9a93f);pointer-events:none;box-shadow:0 0 0 1px rgba(0,0,0,.35)}
+.tswap-knob{position:absolute;top:50%;left:50%;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:var(--ts-bg,#000);border:2px solid var(--ts-accent,#d9a93f)}
+.tswap-knob::before,.tswap-knob::after{content:"";position:absolute;top:50%;margin-top:-5px;border:5px solid transparent}
+.tswap-knob::before{left:1px;border-right-color:var(--ts-accent,#d9a93f)}
+.tswap-knob::after{right:1px;border-left-color:var(--ts-accent,#d9a93f)}
+.tswap-tag{position:absolute;top:10px;padding:3px 8px;border-radius:4px;font:600 12px/1.3 var(--ts-font,system-ui,sans-serif);white-space:nowrap}
+.tswap-tag-dark{right:10px;background:#000;color:#ece9e1}
+.tswap-tag-light{left:10px;background:#f6f5f1;color:#1b1a17}
+.tswap-anim .tswap-light{transition:clip-path .45s ease}
+.tswap-anim .tswap-bar{transition:left .45s ease}
+.tswap-range{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y;-webkit-appearance:none;appearance:none}
+.tswap:has(.tswap-range:focus-visible){outline:2px solid var(--ts-accent,#d9a93f);outline-offset:3px}
+.tswap-btns{display:inline-flex;margin-top:10px;border:1px solid var(--ts-line,#2c2a25);border-radius:6px;overflow:hidden}
+.tswap-btns button{min-height:32px;padding:4px 14px;border:0;background:transparent;color:var(--ts-ink,#ece9e1);font:500 13px/1.2 var(--ts-font,system-ui,sans-serif);cursor:pointer}
+.tswap-btns button+button{border-left:1px solid var(--ts-line,#2c2a25)}
+.tswap-btns button[aria-pressed="true"]{background:var(--ts-accent,#d9a93f);color:#000}
+.tswap-btns button:focus-visible{outline:2px solid var(--ts-accent,#d9a93f);outline-offset:-2px}
+@media(prefers-reduced-motion:reduce){.tswap-anim .tswap-light,.tswap-anim .tswap-bar{transition:none}}
+@media(forced-colors:active){.tswap-bar{background:CanvasText}.tswap-btns button[aria-pressed="true"]{outline:2px solid Highlight}}

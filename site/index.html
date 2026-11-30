@@ -14,6 +14,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Marcellus&display=swap">
 <link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/rq-method.css">
+<link rel="stylesheet" href="assets/theme-swap.css">
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -38,7 +39,7 @@
   <figure class="preview">
     <div class="window">
       <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i><span>Research workspace</span></div>
-      <img src="assets/img/terminal-desk-dark.webp" width="1600" height="1000" alt="The research workspace with simulated data: a system pulse row, a readout for a fictional company and a daily chart with Bollinger bands, a moving average and volume.">
+      <img src="assets/img/terminal-desk-dark.webp" data-light="assets/img/terminal-desk-light.webp" width="1600" height="1000" alt="The research workspace with simulated data: a system pulse row, a readout for a fictional company and a daily chart with Bollinger bands, a moving average and volume.">
     </div>
     <figcaption><b>Simulated data.</b> The terminal's own code running on generated prices for fictional companies, marked by a banner. Not real market data or a real model result.</figcaption>
   </figure>
@@ -53,31 +54,31 @@
     </div>
     <div class="gallery">
       <figure>
-        <img loading="lazy" src="assets/img/pestle-world-dark.webp" width="1600" height="1000" alt="PESTLE world view with simulated values: a world map coloured by yearly inflation, layer buttons for the six factors, a ranked list of countries, a country card and the fictional company's sentences naming each country.">
+        <img loading="lazy" src="assets/img/pestle-world-dark.webp" data-light="assets/img/pestle-world-light.webp" width="1600" height="1000" alt="PESTLE world view with simulated values: a world map coloured by yearly inflation, layer buttons for the six factors, a ranked list of countries, a country card and the fictional company's sentences naming each country.">
         <figcaption><b>PESTLE, world view.</b> Six layers of country measures on a map or a globe, with a rank, a year slider and a country card. Countries a company's own documents name are outlined, with the sentences behind them. Built, in review.</figcaption>
       </figure>
       <figure>
-        <img loading="lazy" src="assets/img/pestle-signals-dark.webp" width="1600" height="1000" alt="Signals with fictional data: green and red bubbles for topics in a fictional annual report, top-ten lists of upbeat and troubled topics, the sentences behind one topic, and a stacked area chart of how much each factor is written about.">
+        <img loading="lazy" src="assets/img/pestle-signals-dark.webp" data-light="assets/img/pestle-signals-light.webp" width="1600" height="1000" alt="Signals with fictional data: green and red bubbles for topics in a fictional annual report, top-ten lists of upbeat and troubled topics, the sentences behind one topic, and a stacked area chart of how much each factor is written about.">
         <figcaption><b>Signals.</b> The topics of the latest annual report, green when the company writes about them more upbeat, red when more troubled, with the sentences behind each. How a company writes, not a trading signal. Built, in review.</figcaption>
       </figure>
       <figure>
-        <img loading="lazy" src="assets/img/terminal-bots-office-dark.webp" width="1600" height="1000" alt="The bot office with simulated data: a 3D floor plan with a trading floor of robot desks, a vault, a data room, an order gate, a manager office and a lounge, with a table of every desk, where it sits, what it is doing and its state.">
+        <img loading="lazy" src="assets/img/terminal-bots-office-dark.webp" data-light="assets/img/terminal-bots-office-light.webp" width="1600" height="1000" alt="The bot office with simulated data: a 3D floor plan with a trading floor of robot desks, a vault, a data room, an order gate, a manager office and a lounge, with a table of every desk, where it sits, what it is doing and its state.">
         <figcaption><b>The bot office.</b> The whole bot team as a 3D office floor. Each robot is one program and lights up only from that program's real state, with a table of every desk beside it. Paper only: the office can't place an order. Built, in review.</figcaption>
       </figure>
       <figure>
-        <img loading="lazy" src="assets/img/terminal-bots-desk-dark.webp" width="1600" height="1000" alt="The BOTS desk with simulated data: the bot pipeline with its desks, the bot profit and loss tile, every paper buy and sell, a price chart with fill markers, the event tape and working orders.">
-        <figcaption><b>Bot tiles.</b> The bot pipeline, profit and loss from the paper ledger, every buy and sell, and the event tape. Each paper order goes through the same risk engine, and real orders are blocked.</figcaption>
+        <img loading="lazy" src="assets/img/terminal-bots-pipeline-dark.webp" data-light="assets/img/terminal-bots-pipeline-light.webp" width="1600" height="1000" alt="The bot pipeline tile with simulated agents: signal, analyst, portfolio and execution desks and a manager, each on a model with your own key, with its last call and calls today, the order gate between them, and counts between the stages.">
+        <figcaption><b>Bot tiles, with your own keys.</b> Each agent desk runs on a model you bring your own key for (BYOK), and every order still passes the code's risk engine. Shown here with replayed calls on fictional data: no model is called. In the real terminal the agent desks stay off until the data provider approves in writing.</figcaption>
       </figure>
       <figure>
-        <img loading="lazy" src="assets/img/terminal-portfolio-dark.webp" width="1600" height="1000" alt="The Portfolio page with simulated data: net asset value, cash, unrealised and realised profit, drawdown and beta, a heat map of holdings and an allocation ring by industry.">
+        <img loading="lazy" src="assets/img/terminal-portfolio-dark.webp" data-light="assets/img/terminal-portfolio-light.webp" width="1600" height="1000" alt="The Portfolio page with simulated data: net asset value, cash, unrealised and realised profit, drawdown and beta, a heat map of holdings and an allocation ring by industry.">
         <figcaption><b>Portfolio.</b> The paper ledger read as a portfolio: value, profit and loss, drawdown, beta, holdings and allocation by industry. Read-only.</figcaption>
       </figure>
       <figure>
-        <img loading="lazy" src="assets/img/terminal-fa-dark.webp" width="1600" height="1000" alt="The financial analysis tile with invented statements: ten years of revenue as bars, and the income statement table with growth.">
+        <img loading="lazy" src="assets/img/terminal-fa-dark.webp" data-light="assets/img/terminal-fa-light.webp" width="1600" height="1000" alt="The financial analysis tile with invented statements: ten years of revenue as bars, and the income statement table with growth.">
         <figcaption><b>Company revenue.</b> Income statement, balance sheet, cash flow and ratios as filed with the SEC, up to ten years or eight quarters, with the revenue line charted.</figcaption>
       </figure>
     </div>
-    <p class="disclose">Every screenshot here uses fictional companies, generated prices, invented paper trades and statements, and simulated country figures, marked by a banner. The data providers' terms allow private research, not public display. The research workspace's code is kept in a private repository for the same reason; this repository holds the earlier terminal.</p>
+    <p class="disclose">Every screenshot here uses fictional companies, generated prices, invented paper trades, agent calls and statements, and simulated country figures, marked by a banner. Each one is shown in the dark and the light theme: drag the divider, or press Dark, Both or Light. The data providers' terms allow private research, not public display. The research workspace's code is kept in a private repository for the same reason; this repository holds the earlier terminal.</p>
 
     <div class="ledger">
       <div>
@@ -476,5 +477,6 @@
   <p><a href="https://subashgauchan16.github.io/SubashGauchan-Data-Analytics-Portfolio/">Subash Gauchan's portfolio</a></p>
 </footer>
 <script src="assets/site.js" defer></script>
+<script src="assets/theme-swap.js" defer></script>
 </body>
 </html>
