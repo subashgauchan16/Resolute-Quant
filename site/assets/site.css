@@ -91,6 +91,7 @@ main{display:block;padding:0 clamp(16px,4vw,40px)}
 .mark.done{background:linear-gradient(100deg,#a97a1f,var(--gold-hi) 55%,#b4842a)}
 .mark.now{background:linear-gradient(to top,var(--gold) 50%,#000 50%)}
 .mark.cond{border-style:dashed;border-color:var(--cond);color:var(--cond)}
+.mark.hold{border-style:dashed;background:linear-gradient(to top,rgba(217,169,63,.35) 50%,#000 50%)}
 .legend{list-style:none;margin:0 0 1.6rem;padding:0;display:flex;flex-wrap:wrap;gap:10px 28px;color:var(--mute);font-size:.9rem}
 .legend li{display:flex;align-items:center;gap:10px}
 
@@ -107,6 +108,12 @@ main{display:block;padding:0 clamp(16px,4vw,40px)}
 .track small{font-size:.8rem;color:var(--gold-hi)}
 .track .now small{color:var(--gold)}
 .track .cond small,.track .cond b{color:var(--cond)}
+.track .hold small{color:var(--gold)}
+/* nine stages (plan v1.2): the solid line runs under the gates passed, dashed after */
+.track.nine{grid-template-columns:repeat(9,minmax(0,1fr))}
+.track.nine::before{width:calc(100% / 9 * 2)}
+.track.nine::after{left:calc(100% / 9 * 2 + 7px);width:calc(100% / 9 * 7 - 14px)}
+.stage.hold{border-style:dashed;border-color:var(--gold)}
 
 .stages{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,20rem),1fr));gap:16px}
 .group{grid-column:1/-1;font-size:1.15rem;color:var(--gold-hi);margin:1.4rem 0 0}
@@ -150,6 +157,8 @@ main{display:block;padding:0 clamp(16px,4vw,40px)}
 .verdict.fail small{color:#c9a59c}
 .verdict.pending{color:var(--ink);border-color:#55534c;border-style:dashed}
 .verdict.pending small{color:var(--mute)}
+.verdict.pass{color:var(--gold-hi);border-color:var(--gold);background:rgba(217,169,63,.07)}
+.verdict.pass small{color:var(--mute)}
 .what h4{font-size:1.2rem;margin:0 0 .35rem}
 .what p{color:var(--mute);font-size:.93rem}
 .mark-text{font-size:.9rem;color:var(--ink)}
@@ -200,6 +209,8 @@ footer p:first-child{color:var(--ink)}
   .hero{grid-template-columns:1fr}
   .window{transform:none}
   .gallery{grid-template-columns:1fr 1fr}
+  .track.nine{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:1.2rem}
+  .track.nine::before,.track.nine::after{display:none}
   .rhead{display:none}
   .result{grid-template-columns:10rem minmax(0,1fr);row-gap:.8rem}
   .result .mark-text,.result .audit{grid-column:2}
@@ -212,7 +223,7 @@ footer p:first-child{color:var(--ink)}
   .facts>div{padding-right:0}
   .facts>div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}
   .gallery,.ledger,.pillar-pair,.why,.protocol{grid-template-columns:1fr}
-  .track{grid-template-columns:1fr}
+  .track,.track.nine{grid-template-columns:1fr}
   .track::before,.track::after{display:none}
   .track li{flex-direction:row;align-items:center;gap:12px;padding:.6rem 0;border-top:1px solid var(--line)}
   .track .mark{margin:0}
